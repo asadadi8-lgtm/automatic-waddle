@@ -1,0 +1,1060 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luma — Digital Agency</title>
+    <meta
+      name="description"
+      content="Luma creates high-quality websites and digital experiences for ambitious brands."
+    />
+    <meta property="og:title" content="Luma — Digital Agency" />
+    <meta
+      property="og:description"
+      content="Luma creates high-quality websites and digital experiences for ambitious brands."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Syne (Display) & Plus Jakarta Sans (Body) & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- ======================================================================
+         1. NAVBAR
+         ====================================================================== -->
+    <header class="navbar" id="navbar">
+      <div class="container">
+        <!-- Brand Wordmark -->
+        <a href="#home" class="brand" aria-label="Luma Home">
+          <span>Luma</span>
+          <span class="brand-dot" aria-hidden="true"></span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="nav-menu" aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#work" class="nav-link">Work</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Nav Action -->
+        <div class="nav-actions">
+          <a href="#contact" class="btn btn-primary btn-sm">Start a Project</a>
+          <!-- Mobile Menu Hamburger Button -->
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <ul class="mobile-nav-links">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#services" class="mobile-nav-link">Services</a></li>
+        <li><a href="#work" class="mobile-nav-link">Work</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div style="margin-top: auto; padding-top: 24px; border-top: 1px solid var(--border-subtle);">
+        <a href="#contact" class="btn btn-primary" style="width: 100%;">Start a Project</a>
+      </div>
+    </div>
+
+    <main>
+      <!-- ====================================================================
+           2. HERO SECTION
+           ==================================================================== -->
+      <section class="section hero" id="home">
+        <div class="container">
+          <div class="hero-grid">
+            <!-- Left Hero Content -->
+            <div class="hero-content reveal">
+              <div class="hero-badge">
+                <span class="status-ping" aria-hidden="true"></span>
+                <span>Available for Select Q3/Q4 Partnerships</span>
+              </div>
+
+              <h1 class="hero-headline">
+                Digital experiences built to move <span class="gradient-text">businesses forward.</span>
+              </h1>
+
+              <p class="hero-supporting">
+                Luma creates high-quality websites and digital experiences for ambitious brands.
+              </p>
+
+              <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Start a Project</a>
+                <a href="#work" class="btn btn-secondary">View Our Work</a>
+              </div>
+
+              <!-- Trust Metrics -->
+              <div class="hero-trust">
+                <div class="trust-metric">
+                  <span class="trust-metric-value tabular-nums">99.4%</span>
+                  <span class="trust-metric-label">Client Retention</span>
+                </div>
+                <div style="width: 1px; height: 28px; background: var(--border-subtle);" aria-hidden="true"></div>
+                <div class="trust-metric">
+                  <span class="trust-metric-value tabular-nums">&lt; 0.6s</span>
+                  <span class="trust-metric-label">Median Latency</span>
+                </div>
+                <div style="width: 1px; height: 28px; background: var(--border-subtle);" aria-hidden="true"></div>
+                <div class="trust-metric">
+                  <span class="trust-metric-value tabular-nums">14+</span>
+                  <span class="trust-metric-label">Design Honors</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Hero Abstract Visual (Pure CSS & SVG Shapes/Gradients) -->
+            <div class="hero-visual-wrapper reveal">
+              <div class="hero-abstract-art" aria-hidden="true">
+                <!-- Ambient Glowing Orbs -->
+                <div class="glow-orb orb-primary"></div>
+                <div class="glow-orb orb-secondary"></div>
+                <div class="glow-orb orb-tertiary"></div>
+
+                <!-- Concentric Orbital Grid Lines -->
+                <div class="abstract-orbit orbit-1"></div>
+                <div class="abstract-orbit orbit-2"></div>
+
+                <!-- Floating Interactive Glass Artifact Top Right -->
+                <div class="floating-chip chip-top-right">
+                  <div class="chip-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                  </div>
+                  <div class="chip-text">
+                    <span class="chip-label">Design Velocity</span>
+                    <span class="chip-val tabular-nums">+340% Speed</span>
+                  </div>
+                </div>
+
+                <!-- Central Glass Interface Frame -->
+                <div class="hero-glass-core">
+                  <div class="core-top-bar">
+                    <div class="core-dots">
+                      <div class="core-dot"></div>
+                      <div class="core-dot"></div>
+                      <div class="core-dot"></div>
+                    </div>
+                    <span class="core-status tabular-nums">FRAME_RATE: 60FPS</span>
+                  </div>
+
+                  <div class="core-canvas">
+                    <!-- Stylized SVG Kinetic Mesh Graph -->
+                    <svg class="art-waveform" viewBox="0 0 340 70" fill="none" preserveAspectRatio="none">
+                      <path
+                        d="M0 50 C 40 20, 80 65, 130 35 C 180 5, 230 45, 280 20 C 310 5, 330 15, 340 10"
+                        stroke="url(#coreGradient)"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M0 50 C 40 20, 80 65, 130 35 C 180 5, 230 45, 280 20 C 310 5, 330 15, 340 10 L 340 70 L 0 70 Z"
+                        fill="url(#coreFillGradient)"
+                      />
+                      <defs>
+                        <linearGradient id="coreGradient" x1="0" y1="0" x2="340" y2="0" gradientUnits="userSpaceOnUse">
+                          <stop stop-color="#818CF8" />
+                          <stop offset="0.5" stop-color="#06B6D4" />
+                          <stop offset="1" stop-color="#F59E0B" />
+                        </linearGradient>
+                        <linearGradient id="coreFillGradient" x1="0" y1="0" x2="0" y2="70" gradientUnits="userSpaceOnUse">
+                          <stop stop-color="rgba(99, 102, 241, 0.25)" />
+                          <stop offset="1" stop-color="transparent" />
+                        </linearGradient>
+                      </defs>
+                    </svg>
+
+                    <!-- Tactile Frequency Bars -->
+                    <div class="art-bars">
+                      <div class="art-bar" style="height: 35%;"></div>
+                      <div class="art-bar" style="height: 60%;"></div>
+                      <div class="art-bar" style="height: 85%;"></div>
+                      <div class="art-bar" style="height: 45%;"></div>
+                      <div class="art-bar" style="height: 95%;"></div>
+                      <div class="art-bar" style="height: 70%;"></div>
+                      <div class="art-bar" style="height: 55%;"></div>
+                      <div class="art-bar" style="height: 80%;"></div>
+                    </div>
+                  </div>
+
+                  <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: var(--text-muted); border-top: 1px solid var(--border-subtle); padding-top: 12px;">
+                    <span style="font-family: var(--font-mono); color: var(--text-secondary);">ACCESSIBILITY: AAA</span>
+                    <span style="font-family: var(--font-mono); color: var(--accent-light);">CORE_WEB_VITALS: 100</span>
+                  </div>
+                </div>
+
+                <!-- Floating Glass Artifact Bottom Left -->
+                <div class="floating-chip chip-bottom-left">
+                  <div class="chip-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                    </svg>
+                  </div>
+                  <div class="chip-text">
+                    <span class="chip-label">Client Revenue</span>
+                    <span class="chip-val tabular-nums">$120M+ Generated</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           3. SERVICES SECTION
+           ==================================================================== -->
+      <section class="section" id="services" style="background-color: var(--bg-subtle);">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-label">Capabilities & Focus</div>
+            <h2 class="section-title">Built with purpose. Engineered for scale.</h2>
+            <p class="section-desc">
+              We operate at the intersection of design precision and robust software architecture, delivering end-to-end solutions that elevate brand authority.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <!-- 1. Web Design -->
+            <article class="service-card reveal">
+              <div class="service-icon-wrap" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="9" y1="21" x2="9" y2="9"></line>
+                </svg>
+              </div>
+              <div class="service-info">
+                <h3 class="service-title">Web Design</h3>
+                <p class="service-desc">
+                  Bespoke art direction and responsive design tailored to communicate distinct brand character, command visitor attention, and foster emotional resonance.
+                </p>
+              </div>
+              <div class="service-tags">
+                <span>Art Direction</span>
+                <span>Design Systems</span>
+                <span>Micro-Interactions</span>
+              </div>
+            </article>
+
+            <!-- 2. Web Development -->
+            <article class="service-card reveal">
+              <div class="service-icon-wrap" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div class="service-info">
+                <h3 class="service-title">Web Development</h3>
+                <p class="service-desc">
+                  Sub-second loading times, semantic accessible markup, and rock-solid frontend infrastructure engineered to scale seamlessly across global traffic spikes.
+                </p>
+              </div>
+              <div class="service-tags">
+                <span>Semantic HTML5</span>
+                <span>Fluid CSS</span>
+                <span>Vanilla Performance</span>
+              </div>
+            </article>
+
+            <!-- 3. UI/UX Design -->
+            <article class="service-card reveal">
+              <div class="service-icon-wrap" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20h9"></path>
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                </svg>
+              </div>
+              <div class="service-info">
+                <h3 class="service-title">UI/UX Design</h3>
+                <p class="service-desc">
+                  Human-centered customer journeys, frictionless user flows, and wireframe prototypes validated against real usability benchmarks to maximize clarity.
+                </p>
+              </div>
+              <div class="service-tags">
+                <span>User Flows</span>
+                <span>Wireframing</span>
+                <span>Usability Audits</span>
+              </div>
+            </article>
+
+            <!-- 4. Digital Strategy -->
+            <article class="service-card reveal">
+              <div class="service-icon-wrap" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                </svg>
+              </div>
+              <div class="service-info">
+                <h3 class="service-title">Digital Strategy</h3>
+                <p class="service-desc">
+                  Comprehensive digital positioning, conversion funnel optimization, and technical roadmaps tailored to compound qualified inbound leads and customer lifetime value.
+                </p>
+              </div>
+              <div class="service-tags">
+                <span>Funnel Architecture</span>
+                <span>CRO</span>
+                <span>Growth Strategy</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           4. WORK / PORTFOLIO SECTION
+           ==================================================================== -->
+      <section class="section" id="work">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-label">Selected Work</div>
+            <h2 class="section-title">Case studies in digital transformation.</h2>
+            <p class="section-desc">
+              Explore how we helped market leaders solve intricate interface challenges, rebuild conversion pipelines, and define digital standards.
+            </p>
+          </div>
+
+          <div class="work-grid">
+            <!-- Project 1: Nova Finance -->
+            <article class="project-card reveal">
+              <div class="project-content">
+                <div class="project-meta">
+                  <span>FinTech</span>
+                  <span aria-hidden="true">/</span>
+                  <span>Web Platform</span>
+                </div>
+                <h3 class="project-title">Nova Finance</h3>
+                <p class="project-desc">
+                  Next-generation institutional wealth dashboard featuring real-time liquidity graphs, algorithmic yield tracking, and high-density dark mode financial visualization.
+                </p>
+
+                <div class="project-metrics">
+                  <div>
+                    <div class="project-metric-val tabular-nums">+142%</div>
+                    <div class="project-metric-lbl">Daily Engagement</div>
+                  </div>
+                  <div>
+                    <div class="project-metric-val tabular-nums">450ms</div>
+                    <div class="project-metric-lbl">Query Render Speed</div>
+                  </div>
+                  <div>
+                    <div class="project-metric-val tabular-nums">$4.2B</div>
+                    <div class="project-metric-lbl">Assets Monitored</div>
+                  </div>
+                </div>
+
+                <div>
+                  <button
+                    class="btn btn-outline"
+                    data-project-trigger="nova"
+                    aria-label="View Nova Finance Project Details"
+                  >
+                    <span>View Project</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Visual Preview (Pure CSS/SVG UI Mockup) -->
+              <div class="project-preview">
+                <div class="nova-preview-canvas" aria-hidden="true">
+                  <div class="nova-header">
+                    <div>
+                      <div style="font-size: 0.75rem; color: var(--text-muted);">TOTAL PORTFOLIO YIELD</div>
+                      <div class="nova-balance tabular-nums">$28,491,240.00</div>
+                    </div>
+                    <div class="nova-growth tabular-nums">
+                      <span>▲ +18.4%</span>
+                    </div>
+                  </div>
+
+                  <!-- SVG Bezier Chart -->
+                  <svg class="nova-chart" viewBox="0 0 400 110" fill="none">
+                    <path
+                      d="M0 90 Q 60 70, 120 75 T 220 40 T 320 30 T 400 12"
+                      stroke="#818CF8"
+                      stroke-width="3"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M0 90 Q 60 70, 120 75 T 220 40 T 320 30 T 400 12 L 400 110 L 0 110 Z"
+                      fill="url(#novaGrad)"
+                    />
+                    <defs>
+                      <linearGradient id="novaGrad" x1="0" y1="0" x2="0" y2="110" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="rgba(129, 140, 248, 0.3)" />
+                        <stop offset="1" stop-color="transparent" />
+                      </linearGradient>
+                    </defs>
+                  </svg>
+
+                  <div class="nova-breakdown">
+                    <div class="nova-stat-box">
+                      <div class="nova-stat-title">LIQUIDITY</div>
+                      <div class="nova-stat-num tabular-nums">$9.4M</div>
+                    </div>
+                    <div class="nova-stat-box">
+                      <div class="nova-stat-title">SPREAD</div>
+                      <div class="nova-stat-num tabular-nums">0.02 bp</div>
+                    </div>
+                    <div class="nova-stat-box">
+                      <div class="nova-stat-title">SHARPE</div>
+                      <div class="nova-stat-num tabular-nums">3.42</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: Arc Studio -->
+            <article class="project-card reveal">
+              <div class="project-content">
+                <div class="project-meta">
+                  <span>Architecture</span>
+                  <span aria-hidden="true">/</span>
+                  <span>Brand Experience</span>
+                </div>
+                <h3 class="project-title">Arc Studio</h3>
+                <p class="project-desc">
+                  An immersive digital monograph and spatial portfolio for an international architectural atelier, pairing brutalist typography with kinetic structural layouts.
+                </p>
+
+                <div class="project-metrics">
+                  <div>
+                    <div class="project-metric-val tabular-nums">3.4x</div>
+                    <div class="project-metric-lbl">Inbound Inquiries</div>
+                  </div>
+                  <div>
+                    <div class="project-metric-val tabular-nums">4.8 min</div>
+                    <div class="project-metric-lbl">Avg Dwell Time</div>
+                  </div>
+                  <div>
+                    <div class="project-metric-val">SOTD</div>
+                    <div class="project-metric-lbl">Design Honor</div>
+                  </div>
+                </div>
+
+                <div>
+                  <button
+                    class="btn btn-outline"
+                    data-project-trigger="arc"
+                    aria-label="View Arc Studio Project Details"
+                  >
+                    <span>View Project</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Visual Preview (Architectural Wireframe Mockup) -->
+              <div class="project-preview">
+                <div class="arc-preview-canvas" aria-hidden="true">
+                  <div class="arc-wireframe"></div>
+                  <div style="position: relative; z-index: 1; display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">
+                    <span>PLAN // 04</span>
+                    <span>SCALE 1:50</span>
+                  </div>
+
+                  <!-- Architectural Isometric Facade Lines -->
+                  <svg class="arc-facade-svg" viewBox="0 0 320 120" fill="none">
+                    <polygon points="40,90 160,20 280,90 160,115" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" />
+                    <line x1="160" y1="20" x2="160" y2="115" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" />
+                    <line x1="100" y1="55" x2="100" y2="102" stroke="rgba(99,102,241,0.6)" stroke-width="1" />
+                    <line x1="220" y1="55" x2="220" y2="102" stroke="rgba(99,102,241,0.6)" stroke-width="1" />
+                    <circle cx="160" cy="20" r="3" fill="#818CF8" />
+                  </svg>
+
+                  <div class="arc-caption">
+                    <div>
+                      <div class="arc-title-sm">Pavilion VII — Lake Lucerne</div>
+                      <div style="font-size: 0.6875rem; color: var(--text-muted);">PRESTRESSED CONCRETE &amp; ANODIZED BRONZE</div>
+                    </div>
+                    <div class="arc-loc">SWITZERLAND</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: Flow Commerce -->
+            <article class="project-card reveal">
+              <div class="project-content">
+                <div class="project-meta">
+                  <span>E-Commerce</span>
+                  <span aria-hidden="true">/</span>
+                  <span>Direct-to-Consumer</span>
+                </div>
+                <h3 class="project-title">Flow Commerce</h3>
+                <p class="project-desc">
+                  High-conversion luxury lifestyle commerce storefront engineered for instantaneous checkout, interactive product storytelling, and seamless mobile responsiveness.
+                </p>
+
+                <div class="project-metrics">
+                  <div>
+                    <div class="project-metric-val tabular-nums">+42%</div>
+                    <div class="project-metric-lbl">Mobile Conversion</div>
+                  </div>
+                  <div>
+                    <div class="project-metric-val tabular-nums">-38%</div>
+                    <div class="project-metric-lbl">Cart Abandonment</div>
+                  </div>
+                  <div>
+                    <div class="project-metric-val tabular-nums">0.8s</div>
+                    <div class="project-metric-lbl">Interactive Speed</div>
+                  </div>
+                </div>
+
+                <div>
+                  <button
+                    class="btn btn-outline"
+                    data-project-trigger="flow"
+                    aria-label="View Flow Commerce Project Details"
+                  >
+                    <span>View Project</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Visual Preview (Boutique Store Mockup) -->
+              <div class="project-preview">
+                <div class="flow-preview-canvas" aria-hidden="true">
+                  <div class="flow-top-pill">
+                    <span style="font-family: var(--font-mono); color: var(--accent-light);">EDITION 01</span>
+                    <span style="font-size: 0.6875rem; color: var(--state-success);">● IN STOCK (SHIPS IN 24H)</span>
+                  </div>
+
+                  <div class="flow-showcase">
+                    <div class="flow-item-silhouette"></div>
+                  </div>
+
+                  <div class="flow-action-row">
+                    <div>
+                      <div style="font-size: 0.8125rem; font-weight: 600; color: #FFFFFF;">Aer Chronograph 40mm</div>
+                      <div class="flow-price tabular-nums">$680.00 USD</div>
+                    </div>
+                    <div class="flow-add-btn">Instant Checkout →</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           5. STATS SECTION
+           ==================================================================== -->
+      <section class="stats-section" id="stats">
+        <div class="container">
+          <div class="stats-grid">
+            <!-- 50+ Projects -->
+            <div class="stat-item reveal">
+              <div class="stat-number tabular-nums">
+                <span data-stat-target="50" data-stat-suffix="+">50+</span>
+              </div>
+              <div class="stat-label">Projects Completed</div>
+            </div>
+
+            <!-- 32 Clients -->
+            <div class="stat-item reveal">
+              <div class="stat-number tabular-nums">
+                <span data-stat-target="32" data-stat-suffix="">32</span>
+              </div>
+              <div class="stat-label">Trusted Enterprise Clients</div>
+            </div>
+
+            <!-- 8 Countries -->
+            <div class="stat-item reveal">
+              <div class="stat-number tabular-nums">
+                <span data-stat-target="8" data-stat-suffix="">8</span>
+              </div>
+              <div class="stat-label">Countries Represented</div>
+            </div>
+
+            <!-- 4.9/5 Rating -->
+            <div class="stat-item reveal">
+              <div class="stat-number tabular-nums">
+                <span data-stat-target="4.9" data-stat-decimal="true" data-stat-suffix="/5">4.9/5</span>
+              </div>
+              <div class="stat-label">Average Client Rating</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           6. ABOUT SECTION
+           ==================================================================== -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <!-- Left Column: Agency Manifesto & Ethos -->
+            <div class="reveal">
+              <div class="section-label">Agency Philosophy</div>
+              <h2 class="about-intro-title">
+                We design for brands that refuse to blend into the background.
+              </h2>
+              <div class="about-narrative">
+                <p>
+                  Founded with an obsessive dedication to craft, Luma operates as a boutique creative engineering partner for founders, visionaries, and enterprise innovators.
+                </p>
+                <p>
+                  We reject the bloat of traditional full-service firms. By pairing senior design strategists directly with senior web engineers, we eliminate bureaucratic handoffs, accelerate iteration cycles, and build digital platforms that win competitive categories.
+                </p>
+              </div>
+
+              <div class="about-quote-box">
+                <p class="about-quote-text">
+                  "Great digital work is never an accident. It is the natural byproduct of clear thinking, aesthetic courage, and engineering without compromises."
+                </p>
+                <span class="about-quote-author">— Henrik Lindqvist, Founding Partner</span>
+              </div>
+            </div>
+
+            <!-- Right Column: Asymmetric Pillars -->
+            <div class="about-pillars reveal">
+              <div class="pillar-card">
+                <div class="pillar-num">01.</div>
+                <div class="pillar-content">
+                  <h3 class="pillar-title">Precision Craft</h3>
+                  <p class="pillar-desc">
+                    Every curve, type contrast ratio, and layout rhythm is considered with meticulous intent to elevate perceived brand value.
+                  </p>
+                </div>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-num">02.</div>
+                <div class="pillar-content">
+                  <h3 class="pillar-title">Performance First</h3>
+                  <p class="pillar-desc">
+                    Aesthetics mean nothing if the interface stalls. We engineer lean, dependency-conscious codebases that achieve flawless Core Web Vitals.
+                  </p>
+                </div>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-num">03.</div>
+                <div class="pillar-content">
+                  <h3 class="pillar-title">Strategic Impact</h3>
+                  <p class="pillar-desc">
+                    We tie every design decision directly to measurable business outcomes: qualified lead flow, higher average order value, and brand retention.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           7. TESTIMONIALS SECTION
+           ==================================================================== -->
+      <section class="section" id="testimonials" style="background-color: var(--bg-subtle);">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-label">Client Voices</div>
+            <h2 class="section-title">Endorsements from our partners.</h2>
+            <p class="section-desc">
+              Direct perspectives from the leaders we collaborate with across technology, architecture, and luxury retail.
+            </p>
+          </div>
+
+          <div class="testimonials-grid">
+            <!-- Testimonial 1 -->
+            <article class="testimonial-card reveal">
+              <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+              </svg>
+              <p class="testimonial-text">
+                "Luma transformed our complex data architecture into an interface our institutional clients genuinely love using. Our onboarding completion surged by 42% within the first month of launch."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">ER</div>
+                <div class="author-info">
+                  <div class="author-name">Elena Rostova</div>
+                  <div class="author-role">VP of Product, Nova Technologies</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Testimonial 2 -->
+            <article class="testimonial-card reveal">
+              <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+              </svg>
+              <p class="testimonial-text">
+                "Working with Luma was an absolute masterclass in digital storytelling. They respected our architectural vision while pushing the web experience far beyond what we thought possible."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">MV</div>
+                <div class="author-info">
+                  <div class="author-name">Marcus Vance</div>
+                  <div class="author-role">Creative Director, Arc Architecture</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Testimonial 3 -->
+            <article class="testimonial-card reveal">
+              <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+              </svg>
+              <p class="testimonial-text">
+                "Our previous storefront was clunky and bleeding conversions. Luma rebuilt our platform from the ground up, reducing bounce rates and directly driving our highest-revenue quarter yet."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">SC</div>
+                <div class="author-info">
+                  <div class="author-name">Sarah Chen</div>
+                  <div class="author-role">Founder &amp; CEO, Flow Goods</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           8. CTA SECTION
+           ==================================================================== -->
+      <section class="section cta-section">
+        <div class="container">
+          <div class="cta-box reveal">
+            <h2 class="cta-headline">Have a project in mind?</h2>
+            <p class="cta-desc">
+              Let's turn your idea into a digital experience people remember.
+            </p>
+            <div>
+              <a href="#contact" class="btn btn-primary">Let's Talk</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           9. CONTACT SECTION & FORM
+           ==================================================================== -->
+      <section class="section" id="contact" style="background-color: var(--bg-subtle);">
+        <div class="container">
+          <div class="contact-grid">
+            <!-- Left Contact Info -->
+            <div class="contact-info reveal">
+              <div class="section-label">Get in Touch</div>
+              <h2 class="section-title">Tell us about your next ambition.</h2>
+              <p class="section-desc">
+                Whether you are launching a greenfield platform or repositioning an established brand, we are ready to assist.
+              </p>
+
+              <div class="contact-direct-items">
+                <div class="contact-direct-card">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-detail-title">Direct Inquiries</div>
+                    <div class="contact-detail-val">hello@luma-agency.com</div>
+                  </div>
+                </div>
+
+                <div class="contact-direct-card">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-detail-title">Response Commitment</div>
+                    <div class="contact-detail-val">Guaranteed within 24 business hours</div>
+                  </div>
+                </div>
+
+                <div class="contact-direct-card">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-detail-title">Studio Presence</div>
+                    <div class="contact-detail-val">Stockholm · London · San Francisco</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Contact Form Card -->
+            <div class="contact-form-card reveal">
+              <!-- Success Alert Message -->
+              <div class="form-alert-success" id="formSuccessAlert" role="alert">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <div>
+                  <strong style="display: block; font-size: 0.9375rem;">Message received!</strong>
+                  <span style="font-size: 0.8125rem; opacity: 0.9;">Our partners will review your brief and contact you within 24 hours.</span>
+                </div>
+              </div>
+
+              <form class="contact-form" id="contactForm" novalidate>
+                <!-- Name Field -->
+                <div class="form-group">
+                  <label for="userName" class="form-label">
+                    Your Name <span class="req">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="userName"
+                    name="name"
+                    class="form-input"
+                    placeholder="e.g. Henrik Larsson"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="form-error-msg" id="nameError">Please enter your name (minimum 2 characters).</span>
+                </div>
+
+                <!-- Email Field -->
+                <div class="form-group">
+                  <label for="userEmail" class="form-label">
+                    Work Email <span class="req">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="userEmail"
+                    name="email"
+                    class="form-input"
+                    placeholder="e.g. henrik@company.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="form-error-msg" id="emailError">Please enter a valid work email address.</span>
+                </div>
+
+                <!-- Project Type Selection -->
+                <div class="form-group">
+                  <label for="projectType" class="form-label">
+                    Project Type <span class="req">*</span>
+                  </label>
+                  <select id="projectType" name="projectType" class="form-select" required>
+                    <option value="" disabled selected>Select service focus...</option>
+                    <option value="web-design">Web Design &amp; Art Direction</option>
+                    <option value="web-dev">Web Development &amp; Architecture</option>
+                    <option value="ui-ux">UI/UX Redesign &amp; Prototyping</option>
+                    <option value="digital-strategy">Full Digital Strategy</option>
+                    <option value="custom">Other Comprehensive Engagement</option>
+                  </select>
+                  <span class="form-error-msg" id="typeError">Please select a project type.</span>
+                </div>
+
+                <!-- Message Field -->
+                <div class="form-group">
+                  <label for="userMessage" class="form-label">
+                    Project Brief &amp; Goals <span class="req">*</span>
+                  </label>
+                  <textarea
+                    id="userMessage"
+                    name="message"
+                    class="form-textarea"
+                    placeholder="Provide a high-level summary of your objectives, timeline, and current pain points..."
+                    required
+                  ></textarea>
+                  <span class="form-error-msg" id="messageError">Please share at least 10 characters describing your project.</span>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                  <span>Send Message</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================================================================
+         10. FOOTER
+         ====================================================================== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Brand Column -->
+          <div class="footer-brand-col">
+            <a href="#home" class="brand" aria-label="Luma Home">
+              <span>Luma</span>
+              <span class="brand-dot" aria-hidden="true"></span>
+            </a>
+            <p class="footer-desc">
+              High-quality websites and digital experiences engineered for ambitious brands that value precision craft and measurable impact.
+            </p>
+          </div>
+
+          <!-- Navigation Links -->
+          <div>
+            <h4 class="footer-heading">Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="#home" class="footer-link">Home</a></li>
+              <li><a href="#services" class="footer-link">Services</a></li>
+              <li><a href="#work" class="footer-link">Work</a></li>
+              <li><a href="#about" class="footer-link">About</a></li>
+              <li><a href="#contact" class="footer-link">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Social Links -->
+          <div>
+            <h4 class="footer-heading">Connect</h4>
+            <ul class="footer-links">
+              <li>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="footer-link" aria-label="Luma on X (Twitter)">
+                  X / Twitter ↗
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-link" aria-label="Luma on LinkedIn">
+                  LinkedIn ↗
+                </a>
+              </li>
+              <li>
+                <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" class="footer-link" aria-label="Luma on Dribbble">
+                  Dribbble ↗
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-link" aria-label="Luma on GitHub">
+                  GitHub ↗
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+          <div>
+            © 2026 Luma Studio Inc. All rights reserved.
+          </div>
+
+          <button id="backToTopBtn" class="back-to-top-btn" aria-label="Scroll back to top">
+            <span>Back to top</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="18 15 12 9 6 15"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ======================================================================
+         MODAL / PROJECT CASE STUDY DRAWER (Interactive, no dead clicks)
+         ====================================================================== -->
+    <div
+      class="modal-overlay"
+      id="projectModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal-dialog">
+        <button
+          class="modal-close-btn"
+          id="modalCloseBtn"
+          aria-label="Close Case Study Details"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <div class="modal-tag" id="modalCategory">FinTech / Web Platform</div>
+        <h3 class="modal-title" id="modalTitle">Project Title</h3>
+        <p class="modal-desc" id="modalDesc">Detailed subtitle description.</p>
+
+        <!-- Dynamic Impact Metrics Grid -->
+        <div class="modal-grid" id="modalMetrics"></div>
+
+        <!-- Project Breakdown -->
+        <div style="display: flex; flex-direction: column; gap: 20px; font-size: 0.9375rem;">
+          <div>
+            <h4 style="font-size: 0.8125rem; font-family: var(--font-mono); color: var(--accent-light); margin-bottom: 6px; text-transform: uppercase;">
+              The Challenge
+            </h4>
+            <p id="modalChallenge" style="color: var(--text-secondary); line-height: 1.6;"></p>
+          </div>
+
+          <div>
+            <h4 style="font-size: 0.8125rem; font-family: var(--font-mono); color: var(--accent-light); margin-bottom: 6px; text-transform: uppercase;">
+              The Solution
+            </h4>
+            <p id="modalSolution" style="color: var(--text-secondary); line-height: 1.6;"></p>
+          </div>
+
+          <div style="padding-top: 16px; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: 20px; font-size: 0.8125rem; color: var(--text-muted);">
+            <div>Client: <strong id="modalClient" style="color: var(--text-primary); font-weight: 500;"></strong></div>
+            <div>Timeline: <strong id="modalTimeline" style="color: var(--text-primary); font-weight: 500;"></strong></div>
+            <div>Scope: <strong id="modalScope" style="color: var(--text-primary); font-weight: 500;"></strong></div>
+          </div>
+        </div>
+
+        <div style="margin-top: 32px; display: flex; justify-content: flex-end;">
+          <a href="#contact" class="btn btn-primary btn-sm" onclick="document.getElementById('modalCloseBtn')?.click()">
+            Inquire About Similar Project
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Client Script -->
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
